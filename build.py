@@ -232,9 +232,12 @@ def header(active=""):
       <a href="/brands/"{a4}>Brands</a>
       <a href="/shop/"{a5}>All Parts</a>
       <a href="/contact/"{a6}>Contact</a>
+      <form class="search-form nav-search" action="/shop/" method="get">
+        <input type="search" name="q" placeholder="Search parts…" aria-label="Search parts">
+      </form>
     </nav>
     <div class="header-actions">
-      <form class="search-form" action="/shop/" method="get">
+      <form class="search-form header-search" action="/shop/" method="get">
         <input type="search" name="q" placeholder="Search parts…" aria-label="Search parts">
       </form>
       <a href="/cart/" class="cart-link" aria-label="Cart">Cart <span class="cart-count" data-cart-count>0</span></a>
